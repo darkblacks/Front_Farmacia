@@ -10,14 +10,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@nestjs/typeorm": "^11.0.1",
     "@phosphor-icons/react": "latest",
     "@vitejs/plugin-react": "latest",
-    "axios": "latest",
+    "axios": "^1.16.1",
     "framer-motion": "^12.38.0",
+    "pg": "^8.20.0",
     "react": "latest",
     "react-dom": "latest",
     "react-router-dom": "latest",
-    "react-spinners": "latest"
+    "react-spinners": "^0.17.0",
+    "typeorm": "^0.3.29"
   },
   "devDependencies": {
     "@eslint/js": "latest",

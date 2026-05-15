@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Navbar from './components/navbar/Navbar'
 import Footer from './components/footer/Footer'
 import Home from './pages/home/Home'
-import Categorias from './pages/categorias/Categorias'
+import ListaCategorias from './components/categorias/listacategorias/ListaCategorias'
 
 function App() {
   return (
@@ -13,7 +13,7 @@ function App() {
         <div className="flex-1">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/categorias" element={<Categorias />} />
+            <Route path="/categorias" element={<ListaCategorias />} />
           </Routes>
         </div>
 
